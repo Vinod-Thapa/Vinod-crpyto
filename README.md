@@ -276,8 +276,8 @@ A structured learning log, roadmap, and project portfolio documenting my transit
 ## 🤝 Connect
 
 - 📧 Email: [vt26290@gmail.com](mailto:vt26290@gmail.com)
-- GitHub: [your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+- GitHub: [your-username](https://github.com/Vinod-crpyto)
+- LinkedIn: [your-profile](www.linkedin.com/in/vinod-thapa-65708a141)
 
 ---
 
